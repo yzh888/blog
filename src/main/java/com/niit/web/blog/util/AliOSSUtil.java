@@ -17,8 +17,8 @@ public class AliOSSUtil {
     public static String ossUpload(File file){
         String bucketDomain = "https://niit-soft.oss-cn-hangzhou.aliyuncs.com/";
         String endpoint ="oss-cn-hangzhou.aliyuncs.com";
-        String accessKeyID="LTAI4FfRRtnpAC84xMh1pTfT";
-        String accessKeySecret="vh28qKMfqs1v1E2ecofUAnn0sr8svx";
+        String accessKeyID=System.getenv("OSS_ACCESS_KEY_ID");
+        String accessKeySecret=System.getenv("OSS_ACCESS_KEY_SECRET");
         String bucketName="niit-soft";
         String filedir="avatar/";
         String fileName=file.getName();
